@@ -129,7 +129,6 @@ class StudentController extends Controller
         ]);
 
         if ($request->hasFile('profile_image')) {
-            // Delete old profile image if it exists
             if ($student->profile_image) {
                 $oldPath = str_replace(asset('storage/'), '', $student->profile_image);
                 Storage::disk('public')->delete($oldPath);
@@ -159,7 +158,6 @@ class StudentController extends Controller
             ], 404);
         }
 
-        // Delete profile image file if exists
         if ($student->profile_image) {
             $oldPath = str_replace(asset('storage/'), '', $student->profile_image);
             Storage::disk('public')->delete($oldPath);

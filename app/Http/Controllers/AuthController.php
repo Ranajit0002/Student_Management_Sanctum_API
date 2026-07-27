@@ -9,7 +9,6 @@ use Illuminate\Support\Facades\Auth;
 
 class AuthController extends Controller
 {
-    // 1. User Registration
     public function register(Request $request)
     {
         $request->validate([
